@@ -1,0 +1,1 @@
+English Tesseract LSTM model from @tesseract.js-data/eng 1.0.0 and tesseract-ocr/tessdata_best. Apache-2.0. https://github.com/tesseract-ocr/tessdata_best
