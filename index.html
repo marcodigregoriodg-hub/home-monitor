@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Home Monitor. Private household utility readings, costs and forecasts.">
+  <meta name="theme-color" content="#f7f9fc">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./app.css">
+  <title>Home Monitor</title>
+</head>
+<body>
+  <div id="app"><div class="initial" role="status">Home Monitor</div></div>
+  <dialog aria-labelledby="modal-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="photo-camera" type="file" accept="image/*,.heic,.heif" capture="environment" hidden>
+  <input id="photo-gallery" type="file" accept="image/*,.heic,.heif" hidden>
+  <input id="photo-batch" type="file" accept="image/*,.heic,.heif" multiple hidden>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
